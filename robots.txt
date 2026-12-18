@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gonzasego.github.io/alquiler-claro-ar/sitemap.xml
